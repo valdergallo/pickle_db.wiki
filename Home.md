@@ -1,4 +1,4 @@
-# Methods
+# PickleDB Methods
 
 **PickleDB(file_name, save_protocol=2, debug=False)**: PickleDB default arguments
 
