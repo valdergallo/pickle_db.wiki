@@ -19,6 +19,8 @@
 ('Set: ', '_PickleDB__cache', <pickle_db.pickle_db.FileManager object at 0x7f925d55f460>)
 ('Set: ', '_PickleDB__context', {})
 ('Set: ', '_PickleDB__context', {})
+> db.name
+None
 > db.name = 'Wayne'
 ('Set: ', 'name', 'Wayne')
 ('Save', {'name': 'Wayne'}, <_io.BufferedWriter name='cache.db'>)
